@@ -104,18 +104,11 @@ The corresponding simulation videos are available in the `Motion-Studies` direct
 ## Project Details
 
 - **Project:** Aircraft Nose Landing Gear Retraction and Steering
-- **Course:** ME202 – [Course title, if desired]
 - **Project Update:** Final Submission
 - **CAD Platform:** SOLIDWORKS
 - **Total Assembly Components:** 19
 - **Unique Part Designs:** 14
 
-## Author
-
-**Shrihari Rao**
-
-B.Tech – Mechanical Engineering  
-Indian Institute of Technology Dharwad
 
 - GitHub: [Your GitHub Profile](https://github.com/)
 - LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
