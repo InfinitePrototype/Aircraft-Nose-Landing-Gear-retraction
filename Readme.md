@@ -91,34 +91,6 @@ The corresponding simulation videos are available in the `Motion-Studies` direct
 - **Assembly:** Mechanical Mates and Motion Constraints
 - **Simulation:** SolidWorks Motion Studies
 
-## Repository Structure
-
-```text
-aircraft-nose-landing-gear-mechanism/
-│
-├── README.md
-│
-├── Part-Files/
-│   ├── Final-Assembly.SLDASM
-│   └── Individual-Parts/
-│       ├── Outer-Cylinder.SLDPRT
-│       ├── Piston-Shaft.SLDPRT
-│       ├── A-Frame.SLDPRT
-│       └── ...
-│
-├── Motion-Studies/
-│   ├── motion-study.mp4
-│   └── motion-study-2.mp4
-│
-├── Presentation/
-│   └── Aircraft-Gear-Retraction-and-Steering.pptx
-│
-└── Images/
-    └── Assembly-Overview.png
-```
-
-*The directory structure above is a suggested organization for the GitHub repository.*
-
 ## How to View the Project
 
 1. Clone or download this repository.
